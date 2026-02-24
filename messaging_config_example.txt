@@ -1,0 +1,39 @@
+# Messaging System Configuration
+# Copy these environment variables to your system or .env file
+
+# SMS Configuration
+SMS_ENABLED=true
+SMS_PROVIDER=twilio
+TWILIO_ACCOUNT_SID=your_twilio_account_sid_here
+TWILIO_AUTH_TOKEN=your_twilio_auth_token_here
+TWILIO_PHONE_NUMBER=+1234567890
+
+# Alternative SMS Provider (Fast2SMS)
+FAST2SMS_API_KEY=your_fast2sms_api_key_here
+
+# Email Configuration
+EMAIL_ENABLED=true
+SMTP_SERVER=smtp.gmail.com
+SMTP_PORT=587
+EMAIL_USERNAME=your_email@gmail.com
+EMAIL_PASSWORD=your_app_password_here
+EMAIL_FROM_NAME=School Attendance System
+
+# WhatsApp Configuration
+WHATSAPP_ENABLED=true
+WHATSAPP_API_URL=https://graph.facebook.com/v17.0
+WHATSAPP_API_KEY=your_whatsapp_api_key_here
+WHATSAPP_PHONE_NUMBER_ID=your_phone_number_id_here
+
+# Database Configuration (if using MySQL)
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=attendance_user
+DB_PASSWORD=your_mysql_password
+DB_NAME=attendance_system
+
+# Flask Configuration
+SECRET_KEY=your-secret-key-change-this-in-production
+FLASK_ENV=development
+
+
